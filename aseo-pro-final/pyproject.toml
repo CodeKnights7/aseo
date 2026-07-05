@@ -1,0 +1,8 @@
+[tool.poetry]
+name = "aseo-pro-final"
+version = "0.1.0"
+description = "ASEO Pro Final"
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
